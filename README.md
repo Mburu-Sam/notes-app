@@ -5,6 +5,8 @@ The project follows clean component separation and controlled state management.
 
 ---
 
+[Visit Live Site](https://notes-app-ten-mocha.vercel.app/)
+
 ## Features
 
 - Create notes  
